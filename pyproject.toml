@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-to-csv-cli"
+version = "1.0.0"
+description = "Convert a JSON array of flat objects to CSV, and back again."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "All Rights Reserved" }
+authors = [{ name = "sidcore-dev" }]
+keywords = ["json", "csv", "convert", "cli", "devtools"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: Other/Proprietary License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Build Tools",
+]
+
+[project.scripts]
+json-to-csv-cli = "json_to_csv_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
