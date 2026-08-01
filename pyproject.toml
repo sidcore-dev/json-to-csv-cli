@@ -8,12 +8,12 @@ version = "1.0.0"
 description = "Convert a JSON array of flat objects to CSV, and back again."
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "All Rights Reserved" }
+license = { text = "MIT" }
 authors = [{ name = "sidcore-dev" }]
 keywords = ["json", "csv", "convert", "cli", "devtools"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: Other/Proprietary License",
+    "License :: OSI Approved :: MIT License",
     "Environment :: Console",
     "Topic :: Software Development :: Build Tools",
 ]
